@@ -8,6 +8,6 @@ Welcome to the Repo-16 wiki!
 | Roll Number  | Name |
 | ------------- | ------------- |
 | 1728  | Suyash Kamat  |
-| 1727  | Avinash Y  |
+| 1726  | Avinash Y  |
 | 1727  | Ashwini  |
 | 1746  | Sukhi  |
