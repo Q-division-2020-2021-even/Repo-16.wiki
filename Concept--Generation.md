@@ -1,4 +1,4 @@
-**Establishing function
+**Establishing function**
 **Identify function**
 |Sl.No | Functions from User Perspective | Functions from Designer perspective |
 |-------------|-------------|-------------|-------------|
