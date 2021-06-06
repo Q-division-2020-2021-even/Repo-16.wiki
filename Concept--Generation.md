@@ -6,5 +6,5 @@
 2|Hold the machine|Wipe the screen|
 3|Store the cleaning solution|Attach/Detach cleaning material|
 4|cleaning solution|Cleaning solution can be detached|
-5|  Accept input from the user|
-6|  Casing|
+5|  |Accept input from the user|
+6|  |Casing|
