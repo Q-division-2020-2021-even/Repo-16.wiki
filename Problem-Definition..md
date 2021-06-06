@@ -5,7 +5,7 @@
 |SL.NO|USER|
 |-----|----|
 |USER 01|Independent people.|
-|USER 02|Mobile Service Centers.|
+|USER 02|Mobile Service Center.|
 
 ### TASK B1-QUESTION AND ANSWERS
 |SL.NO|OUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINT/FUNCTION|
@@ -19,7 +19,7 @@
 |7.|Should the machine use a sponge or a microfiber cloth? |Microfibre cloth. |Constraint|
 |8.|How much can you afford to spend on the machine?|It should be less than Rs.500.| Objective|
 |9.| How much space can the machine occupy?|It should occupy a space of 1X1X1 feet.|Constraint|
-|10.|What characteristics do you mainly require from the machine?|Lightweight User friendly.| Function|
+|10.|What characteristics do you mainly require from the machine?|Lightweight User friendly.| Objective|
 
 ### TASK B2-OUESTION AND ANSWERS
 |SL.NO|OUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINT/FUNCTION|
@@ -27,10 +27,10 @@
 |1.|How much time should the machine take to clean your phone? | It should take a maximum of 30 seconds to clean a phone. |Constraint  |
 |2.| How much can you afford to spend on the machine? | We can afford a maximum of Rs.1000 to spend on the machine. | Constraint  |
 |3.| How much space can the machine occupy?  | It can occupy the space of 1x1x1feet. |Constraint |
-|4.|  What characteristics do you mainly require from the machine? | Lightweight User friendly.  | Objective  |
+|4.|  What characteristics do you mainly require from the machine? | Lightweight User friendly.  | Objective|
 |5.|  What should be the weight of the machine? |  Below 1 KG. | Constraint  |
 |6.| Should there be a sound when the cleaning is over?  |  Yes there should be a beep sound| Objective  |
-|7.| On a single charge for how much time should the machine work? | It should at least work 20 times on a single charge.  | Constraint  |
+|7.| On a single charge for how much time should the machine work? | It should at least work 20 times on a single charge.  | Function|
 |8.| Should the machine clean the mobile using any solution?	  | It should clean the mobile using a cleaning solution.  | Function |
 |9.|  Should the water be sprinkled on screen externally or from the machine?	 | The solution should be sprinkled from the machine.  | Function  |
 |10.|  Should the machine use sponge or a microfiber cloth?	 |  Microfibre cloth.  | Objective   |
@@ -61,13 +61,10 @@
 ### TASK-E IDENTIFYING CLIENTS FUNCTIONS
 |SL.NO|LIST OF FUNCTIONS|USER NAME|WRITE(COMMON/UNIQUE/CONTRADICTORY)|
 |-----|-----------------|---------|----------------------------------|
-|1.|       |      |  |
-|2.| |    |  |
-|3.|  |    |  |
-|4.|  |  |  |
-|5.|     |   |  |
-|6.|  | |  |
-
+|1.| It should clean the mobile using a cleaning solution. |Independent people.      | Common |
+|2.|It should at least work 20 times on a single charge. | Independent people.   | Common|
+|3.|It should clean the mobile using a cleaning solution.  |  Mobile Service Center.  | Unique|
+|4.| IThe solution should be sprinkled from the machine.|Mobile Service Center.  | Unique |
 ### TASK F-PROBLEM DEFINITION
 Designing a wiping machine such that it should clean the screens of electronic devices such as mobiles, tabs, etc. It should be automatic and should cost below Rs 1000. 
   It should mainly clean the mobile screen using a cleaning solution. It should be automatic, easy to store, and user-friendly to handle. The machine’s size should be 1x1x1 feet which won’t occupy much of the space. 
