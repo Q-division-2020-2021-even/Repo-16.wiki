@@ -24,16 +24,16 @@
 ### TASK B2-OUESTION AND ANSWERS
 |SL.NO|OUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINT/FUNCTION|
 |-----|---------|-------|----------------------------|
-|1.| |  |  |
-|2.|  |  |   |
-|3.|   |  | |
-|4.|   |   |   |
-|5.|   |   |   |
-|6.|   |  |   |
-|7.|  |   |   |
-|8.|   |   |   |
-|9.|   |   |   |
-|10.|   |    |    |
+|1.|How much time should the machine take to clean your phone? | It should take a maximum of 30 seconds to clean a phone. |  |
+|2.| How much can you afford to spend on the machine? | We can afford a maximum of Rs.1000 to spend on the machine. |   |
+|3.| How much space can the machine occupy?  | It can occupy the space of 1x1x1feet. | |
+|4.|  What characteristics do you mainly require from the machine? | Lightweight User friendly.  |   |
+|5.|  What should be the weight of the machine? |  Below 1 KG. |   |
+|6.| Should there be a sound when the cleaning is over?  |  Yes there should be a beep sound|   |
+|7.| On a single charge for how much time should the machine work? | It should at least work 20 times on a single charge.  |   |
+|8.| Should the machine clean the mobile using any solution?	  | It should clean the mobile using a cleaning solution.  |   |
+|9.|  Should the water be sprinkled on screen externally or from the machine?	 | The solution should be sprinkled from the machine.  |   |
+|10.|  Should the machine use sponge or a microfiber cloth?	 |  Microfibre cloth.  |    |
 
 ### TASK-C IDENTIFYING CLIENTS OBJECTIVES
 |SL.NO|LIST OF OBJECTIVES|USER NAME|WRITE(COMMON/UNIQUE/CONTRADICTORY)|
