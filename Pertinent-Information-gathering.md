@@ -1,4 +1,4 @@
-Suyash [1728]
+**Suyash [1728]**
 | Sl.No  |    Link address      |     List the features of the product            | Mechanical components| Electronic components| 
 | ------------- | --------------------------------------- |    ----------------------------------------     |  --------------------------       |   -------------      |
 | 01  | (https://www.google.com/search?q=window+wiper+car&hl=en&sxsrf=ALeKk00fl8yGY51dAnSOddt5sQvQ2r7gVw:1620815322379&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjskKXM98PwAhUXcCsKHYEtAQIQ_AUoAXoECAEQAw&biw=1536&bih=731#imgrc=bkwSQp_4GFb6oM https://www.google.com/search?q=window+wiper+car&hl=en&sxsrf=ALeKk00fl8yGY51dAnSOddt5sQvQ2r7gVw:1620815322379&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjskKXM98PwAhUXcCsKHYEtAQIQ_AUoAXoECAEQAw&biw=1536&bih=731#imgrc=8tV6BSZa8CtfoM)  |   A wiper generally consists of a metal arm and one end pivots the other end has a long rubber blade attached to it. Whippletree is the mechanism used for the blades to move in a synchronous and symmetrical direction.|    Two blades which consist of rubber on the front end of it. Contains a nozzle below it.| Electric Motor   |
