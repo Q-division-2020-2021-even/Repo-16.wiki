@@ -1,6 +1,6 @@
 **Establishing function**
 
-Sl.No | Functions from User Perspective | Functions from Designer perspective |
+|Sl.No | Functions from User Perspective | Functions from Designer perspective |
 |-------------|-------------|-------------|-------------|
 1|Hold the mobile|Clean the mobile screen|
 2|Hold the machine|Wipe the screen|
