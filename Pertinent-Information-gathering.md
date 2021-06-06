@@ -15,3 +15,5 @@
 
 
 **Ashwini[1727]**
+| Sl.No  |    Link address      |     List the features of the product            | Mechanical components| Electronic components| 
+| ------------- | --------------------------------------- |    ----------------------------------------     |  --------------------------       |   -------------      |
