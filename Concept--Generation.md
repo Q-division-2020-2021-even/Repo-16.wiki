@@ -8,3 +8,6 @@
 4|cleaning solution|Cleaning solution can be detached|
 5|  |Accept input from the user|
 6|  |Casing|
+
+**Function tree**
+
