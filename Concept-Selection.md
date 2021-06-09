@@ -1,5 +1,5 @@
 **Pugh Chart**
-|Objectives|Concept 1|Concept 2|Concept 3|Concept4|
+|Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 Semi Automatic|      |         |         |        |
 Portability|         |         |         |        |
 Efficiency|          |         |         |        |
