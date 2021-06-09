@@ -23,3 +23,5 @@
 5|Store the cleaning Solution|      |       |       |       |
 6|Hold the machine|        |        |       |       |
 7|Power Source|         |         |         |       |
+ 
+
