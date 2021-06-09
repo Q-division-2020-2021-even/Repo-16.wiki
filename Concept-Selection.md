@@ -20,26 +20,26 @@
 |---------|User Friendly|      |               |
 |---------| Cost|             |                |
 |---------|Aesthetics|        |                |
-Concept 2|----------|-----------|-------------|
----------|Semi Automatic|     |             
----------|Portability|        |             
----------|Efficiency|         |             
----------|User Friendly|      |             
----------| Cost|             |             
----------|Aesthetics|        |             
-Concept 3|----------|-----------|-------------|
----------|Semi Automatic|     |             
----------|Portability|        |             
----------|Efficiency|         |             
----------|User Friendly|      |             
----------| Cost|             |             
----------|Aesthetics|        |             
-Concept 4|----------|-----------|-------------|
----------|Semi Automatic|     |             
----------|Portability|        |             
----------|Efficiency|         |             
----------|User Friendly|      |             
----------| Cost|             |             
----------|Aesthetics|        |             
+|Concept 2|----------|-----------|-------------|
+ |---------|Semi Automatic|     |             |
+|---------|Portability|        |             |
+|---------|Efficiency|         |             |
+|---------|User Friendly|      |             |
+|---------| Cost|             |             |
+|---------|Aesthetics|        |             |
+|Concept 3|----------|-----------|-------------|
+|---------|Semi Automatic|     |          |   
+|---------|Portability|        |            | 
+|---------|Efficiency|         |             |
+|---------|User Friendly|      |             |
+|---------| Cost|             |             |
+|---------|Aesthetics|        |             |
+|Concept 4|----------|-----------|-------------|
+|---------|Semi Automatic|     |             |
+|---------|Portability|        |             |
+|---------|Efficiency|         |             |
+|---------|User Friendly|      |             |
+|---------| Cost|             |             |
+|---------|Aesthetics|        |             |
 
 **Selected Design**
