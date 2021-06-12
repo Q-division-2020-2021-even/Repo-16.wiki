@@ -16,7 +16,7 @@
 
 | Sl No | Functions | Mean 1 | Mean 2 | Mean 3 | Mean 4 |
 |-------|-----------|--------|--------|--------|--------|
-1|Cleaning material |   ![Sponge](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Sponge.jpg)     | ![Microfibre cloth](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Microfibre%20cloth.jpg)       | ![Wiper](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Wiper.jpeg)     |  ![Cotton swab material](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Cotton%20swab%20material.jpg)      |
+1|Cleaning material |   ![Sponge](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Sponge.jpg) Sponge    | ![Microfibre cloth](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Microfibre%20cloth.jpg) Microfibre cloth      | ![Wiper](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Wiper.jpeg)  Wiper   |  ![Cotton swab material](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Cotton%20swab%20material.jpg)Cotton swab material      |
 2|Cleaning Solution |        |        |        |        |
 3|Wiping Movement   |        |        |        |        |
 4|Accept input from the user|       |       |       |       |
