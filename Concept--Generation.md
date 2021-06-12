@@ -26,6 +26,7 @@
 
 **Concept 1**
 ![Design 1 (Top View)](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Design%201%20top%20view.png)
+![Design 1 (Side View)](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Design1%20side%20view.png)
 **Concept 2**
 
 **Concept 3**
