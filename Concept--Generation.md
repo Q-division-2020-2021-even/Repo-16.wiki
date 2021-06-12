@@ -16,7 +16,7 @@
 
 | Sl No | Functions | Mean 1 | Mean 2 | Mean 3 | Mean 4 |
 |-------|-----------|--------|--------|--------|--------|
-1|Cleaning material |        |        |        |        |
+1|Cleaning material |   ![Sponge](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Sponge.jpg)     |        |        |        |
 2|Cleaning Solution |        |        |        |        |
 3|Wiping Movement   |        |        |        |        |
 4|Accept input from the user|       |       |       |       |
