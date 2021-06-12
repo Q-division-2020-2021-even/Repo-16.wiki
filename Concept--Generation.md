@@ -18,7 +18,7 @@
 |-------|-----------|--------|--------|--------|--------|
 1|Cleaning material |   ![Sponge](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Sponge.jpg) Sponge    | ![Microfibre cloth](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Microfibre%20cloth.jpg) Microfibre cloth      | ![Wiper](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Wiper.jpeg)  Wiper   |  ![Cotton swab material](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Cotton%20swab%20material.jpg)Cotton swab material      |
 2|Cleaning Solution |  ![Distilled water](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Distilled%20water.jpg) Distilled water      | ![Ethanol](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Ethanol.jpg) Ethanol       | ![Isopropyl Alcohol Solution](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Isoprophl%20alcohol%20solution.jpg) Isopropyl Alcohol Solution      |   ![Non Aerosol Solution](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Non%20Aerosol%20solution.jpg)   Non Aerosol Solution  |
-3|Wiping Movement   | ![Rack and pinion](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/rack-pinions.jpg) Rack and pinion      |        |        |        |
+3|Wiping Movement   | ![Rack and pinion](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/rack-pinions.jpg) Rack and pinion      | ![Rotational tool](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Rotational%20tool.jpg) Rotational tool       |        |        |
 4|Accept input from the user|       |       |       |       |
 5|Store the cleaning Solution|      |       |       |       |
 6|Hold the machine|        |        |       |       |
