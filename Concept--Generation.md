@@ -22,7 +22,7 @@
 4|Accept input from the user| ![Button](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/power-off-button-.jpg) Button     |  ![Push button switch](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Push%20button.jpg)Push button switch     |  ![Push button horn switch](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Push%20button%20horn%20switch.jpg) Push button horn switch    | ![Toggle switch](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/toggle-switches-.jpg) Toggle switch     |
 5|Store the cleaning Solution|   ![Refill like container](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Refill%20like%20container.jpg)Refill like container   | ![Plastic droppers](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/plastic-dropper-pipette-.jpg)   Plastic droppers   |  ![Tubes](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Blue-Tube-340928010-l7z4i.webp) Tubes    | ![Spray bottle]( https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Spray%20bottle.jpg)  Spray bottle   |
 6|Hold the machine|   ![Grip](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Grip.jpg) Grip    | ![Handle](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/handle.jpg)Handle       |  ![Trolley](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Trolley.jpg)Trolley     |       |
-7|Power Source|         |         |         |       |
+7|Power Source|    ![Removable battery](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/galaxy-remobavle-battery.jpg)Removable battery     |         |         |       |
 
 **Concept 1**
 
