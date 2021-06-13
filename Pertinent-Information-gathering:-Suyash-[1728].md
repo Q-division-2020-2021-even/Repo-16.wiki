@@ -6,5 +6,14 @@
 
 ***
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/wipers-not-working.jpg)
-***
+
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Wiper-blade.jpg)
+***
+# Task 3 Reflection : 
+Q1: List the similarities between the information you gathered with that of your friends?
+Our team has gathered mainly about the wiping machines which basically are used to keep the household clean, we couldn’t find the machines which clean screens or digital electronics.
+
+
+
+Q2: What new information do you learn from this team discussion? 
+I got to know about machines which I didn't even know existed until I looked at my teammates' research and while I was searching for my share of wiping machines I got to know about new phenomena and stuff. 
