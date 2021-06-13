@@ -23,12 +23,12 @@
 | | Cost|       -6      |       The UV lamp of the equipment is costly.         |
 | |Aesthetics|  +7      |        It has attractive casing.        |
 |Concept 2|          |             |           |
- ||Semi Automatic|    + |       Yes it semi automatic    |
-||Portability|        +|         It is very portable as it is small in size.  |            
-||Efficiency|         -|            It doesn't have much efficiency as the materials used are are impaired soon.|
-||User Friendly|      +|             Yes it is user-friendly as it is small in size.|
-|| Cost|             +|             It is cost-efficient because we haven't used the materials which are costly.|
-||Aesthetics|        -|             It is aesthetic as we will have an attractive casing.|
+ ||Semi Automatic|    +8 |       Yes it semi automatic    |
+||Portability|        +7|         It is very portable as it is small in size.  |            
+||Efficiency|         -9|            It doesn't have much efficiency as the materials used are are impaired soon.|
+||User Friendly|      +6|             Yes it is user-friendly as it is small in size.|
+|| Cost|             +6|             It is cost-efficient because we haven't used the materials which are costly.|
+||Aesthetics|        -7|             It is aesthetic as we will have an attractive casing.|
 |Concept 3||||
 ||Semi Automatic|     |          |   
 ||Portability|        |            | 
