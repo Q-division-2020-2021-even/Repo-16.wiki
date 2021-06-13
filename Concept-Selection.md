@@ -37,11 +37,11 @@
 || Cost|      - 6      |    Materials are costly.         |
 ||Aesthetics|   +7     |    Yes it is aesthetic as it has attractive casing.         |
 |Concept 4||||
-||Semi Automatic|     |    Yes it is semi automatic          |
-||Portability|        |     It is portable as it is small in size.    |
-||Efficiency|         |    It has efficiency as sponge absorbs dust and germs.         |
-||User Friendly|      |   Yes it is user friendly as it has no harmful materials.           |
-|| Cost|             |   materials are bit costly          |
-||Aesthetics|        |       not so aesthetic       |
+||Semi Automatic|   +8  |    Yes it is semi automatic          |
+||Portability|        +7|     It is portable as it is small in size.    |
+||Efficiency|        +9 |    It has efficiency as sponge absorbs dust and germs.         |
+||User Friendly|     +6 |   Yes it is user friendly as it has no harmful materials.           |
+|| Cost|           -6  |   materials are bit costly          |
+||Aesthetics|       -7 |       not so aesthetic       |
 
 **Selected Design**
