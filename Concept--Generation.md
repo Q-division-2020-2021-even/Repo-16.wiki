@@ -27,10 +27,24 @@
 **Concept 1**
 ![Design 1 (Top View)](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Design%201%20top%20view.png)
 ![Design 1 (Side View)](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Design1%20side%20view.png)
+
+***
+
 **Concept 2**
+![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Concept%202.jpg)
+| Sl No | Interpreting about the Concept 2 |
+|-------|-----------|
+|   1  |  DC motor is used as driving source  |
+|    2 |  Sponge is used for wiping  |
+|    3 |  Ethanol is used for cleaning the phone.  |
+|     4| It is a battery-driven machine.   |
+| 5| It uses a maple sim mechanism.|
+***
 
 **Concept 3**
 
 **Concept 4**
  
 
+
+***
