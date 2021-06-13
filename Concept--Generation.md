@@ -25,9 +25,8 @@
 7|Power Source|    ![Removable battery](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/galaxy-remobavle-battery.jpg)Removable battery     | ![Charging point](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/charging%20point.jpg)  Charging point      |   ![Solar panel](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/165-watt-zunsolar-original-imafsnfzffhwgfen.jpeg) Solar panel     |  ![Fuel cells](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/fuel%20cell.jpg) Fuel cell    |
 
 **Concept 1**
-![Design 1 (Top View)](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Design%201%20top%20view.png)
-![Design 1 (Side View)](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Design1%20side%20view.png)
 
+![Design 1](https://github.com/Q-division-2020-2021-even/Repo-16/blob/e0c37f5a5c72aeabe2b921a09f7388167f7dad78/IMG_20210614_001019.jpg)
 ***
 
 **Concept 2**
