@@ -5,8 +5,8 @@
 |Portability|     7   |    +     |     +    |    -    |    +     |
 |Efficiency|       9   |    +     |     -    |   +    |      +   |
 |User Friendly|     6  |     -    |      +   |   +     |     +    |
-|Cost|   6    |    -  |     +  |         |       -   |         |
-|Aesthetics|    7     |     +   |    -     |      +    |         |
+|Cost|   6    |    -  |     +  |         |       -   |       -  |
+|Aesthetics|    7     |     +   |    -     |      +    |     -    |
 |+Score|             |    31    |   27      |    30      |   30      |
 |-Score|             |      12  |     16    |     13   |      13   |
 | Total|              |     19   |     11    |     17    |    17    |
