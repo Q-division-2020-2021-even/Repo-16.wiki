@@ -44,7 +44,7 @@
 **Concept 3**
 ![Design 3](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/mobilewipe4.png)
 **Concept 4**
- ![Design 4](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/IMG-20210613-WA0144.jpg)
+ 
 
 
 ***
