@@ -1,15 +1,15 @@
 **Pugh Chart**
 |Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
 |-----------|----------|-------|--------|----------|---------|
-|Semi Automatic| 8     |  +       |   +      |   +     |         |
-|Portability|     7   |    +     |     +    |    -    |         |
-|Efficiency|       9   |    +     |     -    |   +    |         |
-|User Friendly|     6  |     -    |      +   |   +     |         |
+|Semi Automatic| 8     |  +       |   +      |   +     |    +     |
+|Portability|     7   |    +     |     +    |    -    |    +     |
+|Efficiency|       9   |    +     |     -    |   +    |      +   |
+|User Friendly|     6  |     -    |      +   |   +     |     +    |
 |Cost|   6    |    -  |     +  |         |       -   |         |
 |Aesthetics|    7     |     +   |    -     |      +    |         |
-|+Score|             |    31    |   27      |    30      |         |
-|-Score|             |      12  |     16    |     13   |         |
-| Total|              |     19   |     11    |     17    |        |
+|+Score|             |    31    |   27      |    30      |   30      |
+|-Score|             |      12  |     16    |     13   |      13   |
+| Total|              |     19   |     11    |     17    |    17    |
 
 
 **Justification**
@@ -37,11 +37,11 @@
 || Cost|      - 6      |    Materials are costly.         |
 ||Aesthetics|   +7     |    Yes it is aesthetic as it has attractive casing.         |
 |Concept 4||||
-||Semi Automatic|     |             |
-||Portability|        |             |
-||Efficiency|         |             |
-||User Friendly|      |             |
-|| Cost|             |             |
-||Aesthetics|        |             |
+||Semi Automatic|     |    Yes it is semi automatic          |
+||Portability|        |     It is portable as it is small in size.    |
+||Efficiency|         |    It has efficiency as sponge absorbs dust and germs.         |
+||User Friendly|      |   Yes it is user friendly as it has no harmful materials.           |
+|| Cost|             |   materials are bit costly          |
+||Aesthetics|        |       not so aesthetic       |
 
 **Selected Design**
