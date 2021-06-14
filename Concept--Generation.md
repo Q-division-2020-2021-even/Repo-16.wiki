@@ -50,6 +50,13 @@
 
 **Concept 3**
 ![Design 3](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/mobilewipe4.png)
+| Sl No | Interpreting about the Concept 3 |
+|-------|-----------|
+|   1  |  The mobile is placed on the roller for movement  |
+|    2 |  The microfibre cloth is attached to the holder for wiping |
+|    3 | It is not portable  |
+|     4| It is user friendly  |
+| 5| It has attractive casing|
 **Concept 4**
  
 ![Design 4](https://github.com/Q-division-2020-2021-even/Repo-16/blob/ca9be5e3da795fedd2d4c577a76b3cc84de420b9/IMG-20210613-WA0147.jpg)
