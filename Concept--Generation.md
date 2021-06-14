@@ -29,7 +29,7 @@
 ![Design 1](https://github.com/Q-division-2020-2021-even/Repo-16/blob/e0c37f5a5c72aeabe2b921a09f7388167f7dad78/IMG_20210614_001019.jpg)
 ![Design 1](https://github.com/Q-division-2020-2021-even/Repo-16/blob/ed7f202cdebc8cc06ece672d07da717f010bdcbd/IMG_20210614_001043.jpg)
 |Sl No|Interpreting about the Concept 1|
-|------|---------------------|
+|------|------------------------------|
 
 |1.|It uses UV rays to sterilize the mobile phone|
 |2.| The UV rays are effective in killing the germs|
