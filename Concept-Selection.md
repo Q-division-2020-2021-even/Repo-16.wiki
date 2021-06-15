@@ -1,26 +1,26 @@
 **Pugh Chart**
 |Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
 |-----------|----------|-------|--------|----------|---------|
-|Semi Automatic| 8     |  DATUM     |   +      |   +     |    +     |
-|Portability|     7   |   DATUM  |     +    |    -    |    +     |
-|Efficiency|       9   |   DATUM    |     -    |   +    |      +   |
-|User Friendly|     6  |    DATUM  |      +   |   +     |     +    |
-|Cost|   6    |   DATUM |  +  |   -   |       -  |
-|Aesthetics|    7     |    DATUM |    -     |      +    |     -    |
-|+Score|             |   0 |   27      |    30      |   30      |
-|-Score|             |      0  |     16    |     13   |      13   |
-| Total|              |    0  |     11    |     17    |    17    |
+|Semi Automatic| 8     |  +     |   +      |   +     |    +     |
+|Portability|     7   |   +  |     +    |    -    |    +     |
+|Efficiency|       9   |   +   |     -    |   +    |      +   |
+|User Friendly|     6  |   - |      +   |   +     |     +    |
+|Cost|   6    |  - |  + |   -   |       -  |
+|Aesthetics|    7     |    + |    -     |      +    |     -    |
+|+Score|             |   31 |   27      |    30      |   30      |
+|-Score|             |      12 |     16    |     13   |      13   |
+| Total|              |   19  |     11    |     17    |    17    |
 
 
 **Justification**
 |Concepts|Objectives|Score given|Justification|
 |----------|---------|----------|-------------|
 |Concept 1|            |            |             |
- |  |Semi Automatic|0   |           |
-|  |Portability|  0      |             |
-| |Efficiency|      0     |          |
-| |User Friendly|   0   |            |
-| | Cost|       0      |                |
+ |  |Semi Automatic|+8  |           |
+|  |Portability|  +7      |             |
+| |Efficiency|      +9     |          |
+| |User Friendly|   -6   |            |
+| | Cost|       -6      |                |
 | |Aesthetics|  0       |                |
 |Concept 2|          |             |           |
  ||Semi Automatic|    +8 |       Yes it semi automatic    |
