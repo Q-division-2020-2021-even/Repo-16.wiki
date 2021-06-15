@@ -37,7 +37,7 @@
 ***
 
 **Concept 2**
-![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Concept%202.jpg)
+![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/concept%202%20v2.jpg)
 | Sl No | Interpreting about the Concept 2 |
 |-------|-----------|
 |   1  |  DC motor is used as driving source  |
