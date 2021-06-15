@@ -1,15 +1,15 @@
 **Pugh Chart**
 |Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
 |-----------|----------|-------|--------|----------|---------|
-|Semi Automatic| 8     |  +     |   +      |   +     |    +     |
-|Portability|     7   |   +  |     +    |    -    |    +     |
-|Efficiency|       9   |   -   |     -    |   +    |      +   |
-|User Friendly|     6  |   + |      +   |   +     |     +    |
-|Cost          |   6    |  - |  + |   -   |       -  |
-|Aesthetics|    7     |    + |    -     |      +    |     -    |
-|+Score|             |   28 |   27      |    30      |   30      |
-|-Score|             |      15 |     16    |     13   |      13   |
-| Total|              |   13  |     11    |     17    |    17    |
+|Semi Automatic | 8     |  +     |   +      |   +     |    +     |
+|Portability    |     7   |   +  |     +    |    +    |    +     |
+|Efficiency     |       9   |   -   |     -    |   -    |      +   |
+|User Friendly  |     6  |   + |      +   |   +     |     +    |
+|Cost           |   6    |  - |  +         |   +   |       -  |
+|Aesthetics     |    7     |    + |    -     |      -   |     -    |
+|+Score|        |   28 |   27      |    27      |   30      |
+|-Score |       |      15 |     16    |     15   |      13   |
+| Total  |       |   13  |     11    |     12    |    17    |
 
 
 **Justification**
@@ -31,11 +31,11 @@
 ||Aesthetics|        -7|             It is aesthetic as we will have an attractive casing.|
 |Concept 3||||
 ||Semi Automatic|  +8   |    Yes it is semi automatic      |   
-||Portability|      -7  |    It is not portable as it is big in size.        | 
-||Efficiency|        +9 |    It has efficiency as microfibres in cloth absorbs dust and germs.         |
+||Portability|      +7  |    It is  portable .        | 
+||Efficiency|        -9 |   It is not efficient          |
 ||User Friendly|      +6|   Yes it is user friendly as it has no harmful materials.          |
-|| Cost|      - 6      |    Materials are costly.         |
-||Aesthetics|   +7     |    Yes it is aesthetic as it has attractive casing.         |
+|| Cost|      +6      |   It is not costly.         |
+||Aesthetics|   -7     |  It is not so attractive          |
 |Concept 4||||
 ||Semi Automatic|   +8  |    Yes it is semi automatic          |
 ||Portability|        +7|     It is portable as it is small in size.    |
