@@ -3,13 +3,13 @@
 |-----------|----------|-------|--------|----------|---------|
 |Semi Automatic| 8     |  +     |   +      |   +     |    +     |
 |Portability|     7   |   +  |     +    |    -    |    +     |
-|Efficiency|       9   |   +   |     -    |   +    |      +   |
-|User Friendly|     6  |   - |      +   |   +     |     +    |
-|Cost|   6    |  - |  + |   -   |       -  |
+|Efficiency|       9   |   -   |     -    |   +    |      +   |
+|User Friendly|     6  |   + |      +   |   +     |     +    |
+|Cost          |   6    |  - |  + |   -   |       -  |
 |Aesthetics|    7     |    + |    -     |      +    |     -    |
-|+Score|             |   31 |   27      |    30      |   30      |
-|-Score|             |      12 |     16    |     13   |      13   |
-| Total|              |   19  |     11    |     17    |    17    |
+|+Score|             |   28 |   27      |    30      |   30      |
+|-Score|             |      15 |     16    |     13   |      13   |
+| Total|              |   13  |     11    |     17    |    17    |
 
 
 **Justification**
@@ -18,8 +18,8 @@
 |Concept 1|            |            |             |
  |  |Semi Automatic|+8  |  Yes it is semi automatic          |
 |  |Portability|  +7      |  Yes it is portable  as we can carry it anywhere         |
-| |Efficiency|      +9     | Yes it is efficient  as it cleans germs by UV rays       |
-| |User Friendly|   -6   |    It is not  user friendly as UV rays are harmful        |
+| |Efficiency|      -9     |No it is not  specific for mobile wiping      |
+| |User Friendly|   +6   |    Yes it is user friendly       |
 | | Cost|       -6      |     It is costly           |
 | |Aesthetics|  +7      |     Yes it is aesthetic as it has attractive casing           |
 |Concept 2|          |             |           |
