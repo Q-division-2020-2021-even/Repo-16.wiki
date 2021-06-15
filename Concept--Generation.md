@@ -27,6 +27,13 @@
 **Concept 1**
 
 ![Wiper design 1](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Wiper%20design%201.jpeg)
+|Sl No|Interpreting about the Concept 1|
+|-----|--------------------------------|
+|1|The device is able to wipe the phone|
+|2|It is portable|
+|3|Ethanol is used as wiping liquid|
+|4|It has attractive  casing|
+|5|It is user friendly|
 ***
 
 **Concept 2**
