@@ -16,12 +16,12 @@
 |Concepts|Objectives|Score given|Justification|
 |----------|---------|----------|-------------|
 |Concept 1|            |            |             |
- |  |Semi Automatic|+8  |           |
-|  |Portability|  +7      |             |
-| |Efficiency|      +9     |          |
-| |User Friendly|   -6   |            |
-| | Cost|       -6      |                |
-| |Aesthetics|  0       |                |
+ |  |Semi Automatic|+8  |  Yes it is semi automatic          |
+|  |Portability|  +7      |  Yes it is portable  as we can carry it anywhere         |
+| |Efficiency|      +9     | Yes it is efficient  as it cleans germs by UV rays       |
+| |User Friendly|   -6   |    It is not  user friendly as UV rays are harmful        |
+| | Cost|       -6      |     It is costly           |
+| |Aesthetics|  +7      |     Yes it is aesthetic as it has attractive casing           |
 |Concept 2|          |             |           |
  ||Semi Automatic|    +8 |       Yes it semi automatic    |
 ||Portability|        +7|         It is very portable as it is small in size.  |            
