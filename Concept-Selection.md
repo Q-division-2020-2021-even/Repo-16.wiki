@@ -5,7 +5,7 @@
 |Portability|     7   |   DATUM  |     +    |    -    |    +     |
 |Efficiency|       9   |   DATUM    |     -    |   +    |      +   |
 |User Friendly|     6  |    DATUM  |      +   |   +     |     +    |
-|Cost|   6    |    -  |    DATUM  |         |       -   |       -  |
+|Cost|   6    |   DATUM |  +  |   -   |       -  |
 |Aesthetics|    7     |    DATUM |    -     |      +    |     -    |
 |+Score|             |   0 |   27      |    30      |   30      |
 |-Score|             |      0  |     16    |     13   |      13   |
