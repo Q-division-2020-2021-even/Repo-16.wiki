@@ -58,8 +58,7 @@
 | 5| It has attractive casing|
 
 **Concept 4**
- 
-![Design 4](https://github.com/Q-division-2020-2021-even/Repo-16/blob/ca9be5e3da795fedd2d4c577a76b3cc84de420b9/IMG-20210613-WA0147.jpg)
+ ![Design 4](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Design%204.jpeg)
 |Sl No|Interpreting about Concept 4|
 |-----|----------------------------|
 |1.| DC Motor is used for generating drive source |
