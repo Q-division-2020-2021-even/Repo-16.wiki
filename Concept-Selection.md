@@ -1,15 +1,15 @@
 **Pugh Chart**
 |Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
 |-----------|----------|-------|--------|----------|---------|
-|Semi Automatic | 8     |  +     |   +      |   +     |    +     |
-|Portability    |     7   |   +  |     +    |    +    |    +     |
-|Efficiency     |       9   |   -   |     -    |   -    |      +   |
-|User Friendly  |     6  |   + |      +   |   +     |     +    |
-|Cost           |   6    |  - |  +         |   +   |       -  |
-|Aesthetics     |    7     |    + |    -     |      -   |     -    |
-|+Score|        |   28 |   27      |    27      |   30      |
-|-Score |       |      15 |     16    |     15   |      13   |
-| Total  |       |   13  |     11    |     12    |    17    |
+|Semi Automatic | 8     |  +     |   +      |   +     |    DATUM    |
+|Portability    |     7   |   +  |     +    |    +    |    DATUM   |
+|Efficiency     |       9   |   -   |     -    |   -    |      DATUM   |
+|User Friendly  |     6  |   + |      +   |   +     |     DATUM   |
+|Cost           |   6    |  - |  +         |   +   |       DATUM  |
+|Aesthetics     |    7     |    + |    -     |      -   |     DATUM   |
+|+Score|        |   28 |   27      |    27      |   0     |
+|-Score |       |      15 |     16    |     15   |      0  |
+| Total  |       |   13  |     11    |     12    |    0   |
 
 
 **Justification**
@@ -37,12 +37,12 @@
 || Cost|      +6      |   It is not costly.         |
 ||Aesthetics|   -7     |  It is not so attractive          |
 |Concept 4||||
-||Semi Automatic|   +8  |    Yes it is semi automatic          |
-||Portability|        +7|     It is portable as it is small in size.    |
-||Efficiency|        +9 |    It has efficiency as sponge absorbs dust and germs.         |
-||User Friendly|     +6 |   Yes it is user friendly as it has no harmful materials.           |
-|| Cost|           -6  |   materials are bit costly          |
-||Aesthetics|       -7 |       not so aesthetic       |
+||Semi Automatic|   DATUM  |            |
+||Portability|        DATUM|      |
+||Efficiency|        DATUM       |
+||User Friendly|     DATUM|           |
+|| Cost|           DATUM |            |
+||Aesthetics|       DATUM |           |
 
 **Selected Design**
 
