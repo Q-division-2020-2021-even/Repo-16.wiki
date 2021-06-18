@@ -37,12 +37,12 @@
 || Cost|      +6      |   It is not costly.         |
 ||Aesthetics|   -7     |  It is not so attractive          |
 |Concept 4||||
-||Semi Automatic|   DATUM  |            |
-||Portability|        DATUM|      |
-||Efficiency|        DATUM       |
-||User Friendly|     DATUM|           |
-|| Cost|           DATUM |            |
-||Aesthetics|       DATUM |           |
+||Semi Automatic|   0  |            |
+||Portability|        0|      |
+||Efficiency|        0      |
+||User Friendly|     0|           |
+|| Cost|           0 |            |
+||Aesthetics|       0 |           |
 
 **Selected Design**
 
