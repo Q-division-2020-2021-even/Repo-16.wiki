@@ -37,12 +37,12 @@
 || Cost|      0     |            |
 ||Aesthetics|   0     |           |
 |Concept 4||||
-||Semi Automatic|   0  |Yes it is semi automatic.            |
-||Portability|        0|It is not portable.      |
-||Efficiency|        0      |It cleans dust efficiently.
-||User Friendly|     0|It is user friendly as there are no harmful parts .           |
-|| Cost|           0 |It is very costly.            |
-||Aesthetics|       0 | It has attractive casing.          |
+||Semi Automatic|   +8  |Yes it is semi automatic.            |
+||Portability|        -7|It is not portable.      |
+||Efficiency|        +9      |It cleans dust efficiently.
+||User Friendly|     +6|It is user friendly as there are no harmful parts .           |
+|| Cost|           -6 |It is very costly.            |
+||Aesthetics|       +7 | It has attractive casing.          |
 
 **Selected Design**
 
