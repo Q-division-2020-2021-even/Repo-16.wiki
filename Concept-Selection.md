@@ -1,15 +1,15 @@
 **Pugh Chart**
 |Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
 |-----------|----------|-------|--------|----------|---------|
-|Semi Automatic | 8     |  +     |   +      |   +     |    DATUM    |
-|Portability    |     7   |   +  |     +    |    +    |    DATUM   |
-|Efficiency     |       9   |   -   |     -    |   -    |      DATUM   |
-|User Friendly  |     6  |   + |      +   |   +     |     DATUM   |
-|Cost           |   6    |  - |  +         |   +   |       DATUM  |
-|Aesthetics     |    7     |    + |    -     |      -   |     DATUM   |
-|+Score|        |   28 |   27      |    27      |   0     |
-|-Score |       |      15 |     16    |     15   |      0  |
-| Total  |       |   13  |     11    |     12    |    0   |
+|Semi Automatic | 8     |  +     |   +      |   DATUM    |    +    |
+|Portability    |     7   |   +  |     +    |    DATUM|    -   |
+|Efficiency     |       9   |   -   |     -    |   DATUM|      +   |
+|User Friendly  |     6  |   + |      +   |   DATUM|     +   |
+|Cost           |   6    |  - |  +         |   DATUM|       -  |
+|Aesthetics     |    7     |    + |    -     |      DATUM   |     +   |
+|+Score|        |   28 |   27      |    0      |   30    |
+|-Score |       |      15 |     16    |     0   |      13  |
+| Total  |       |   13  |     11    |     0    |    17   |
 
 
 **Justification**
@@ -30,19 +30,19 @@
 || Cost|             +6|             It is cost-efficient because we haven't used the materials which are costly.|
 ||Aesthetics|        -7|             It is aesthetic as we will have an attractive casing.|
 |Concept 3||||
-||Semi Automatic|  +8   |    Yes it is semi automatic      |   
-||Portability|      +7  |    It is  portable .        | 
-||Efficiency|        -9 |   It is not efficient          |
-||User Friendly|      +6|   Yes it is user friendly as it has no harmful materials.          |
-|| Cost|      +6      |   It is not costly.         |
-||Aesthetics|   -7     |  It is not so attractive          |
+||Semi Automatic|  0  |         |   
+||Portability|      0  |            | 
+||Efficiency|        0 |            |
+||User Friendly|      0|            |
+|| Cost|      0     |            |
+||Aesthetics|   0     |           |
 |Concept 4||||
-||Semi Automatic|   0  |            |
-||Portability|        0|      |
-||Efficiency|        0      |
-||User Friendly|     0|           |
-|| Cost|           0 |            |
-||Aesthetics|       0 |           |
+||Semi Automatic|   0  |Yes it is semi automatic.            |
+||Portability|        0|It is not portable.      |
+||Efficiency|        0      |It cleans dust efficiently.
+||User Friendly|     0|It is user friendly as there are no harmful parts .           |
+|| Cost|           0 |It is very costly.            |
+||Aesthetics|       0 | It has attractive casing.          |
 
 **Selected Design**
 
