@@ -7,6 +7,8 @@
 
 2.Wiping Module
 
+![Wiping Module](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Wiping%20Module.png)
+
 **2. Sub system wise Flow Chart**
 
 1.Sprinkling Cabinet
