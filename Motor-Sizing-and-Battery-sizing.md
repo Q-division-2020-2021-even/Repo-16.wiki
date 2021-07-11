@@ -1,21 +1,33 @@
 **Motor Sizing**
+
+
 1.Sprinkling Cabinet
 
-Sprinkler filled with ethanol solution= 50ml.
+Volume of Sprinkler filled with ethanol solution= 1.854 in^3
 
-Push button switch for starting the assembly.
+Volume of Push button switch for starting the assembly=102.392 mm^3
 
-LED and buzzer-Indicates the movement of mobile phone.
+Volume of LED and buzzer-Indicates the movement of mobile phone= 576.079 mm^3 
 
-Battery cells-2 each of 9V.
+Volume of Battery cells-2 each of 16524.719 mm^3
+
+Volume of battery holder-8.407 cm^3 
+
+
+
 
 2.Wiping Module
 
-Weight of wiper with sponge moving with slider crank mechanism-1kg.
+Volume of wiper with sponge moving with slider crank mechanism-341.166 in^3
 
-Weight of rack and pinion- 100g.
+Volume of rack and pinion- 7.91 in^3
 
-Radius of slider crank support-5cm.
+Volume of slider shaft- 99088.345 mm^3
+
+Volume of tray-16159.867 mm^3 
+
+
+
 
 
 
