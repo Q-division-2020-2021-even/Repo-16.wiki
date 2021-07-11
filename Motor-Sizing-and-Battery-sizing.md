@@ -36,3 +36,6 @@ Volume of tray-16159.867 mm^3
 
 
 **Battery Sizing**
+
+
+Required mAh = number of hours x number of motors x Current for 1 motor ( loaded condition ) 
