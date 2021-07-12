@@ -13,7 +13,7 @@
 
 1.Sprinkling Cabinet
 
-![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/de78098ad5a4ed7bbc378560b07945bda77e0711/sprinkling%20cabinet%20flowchart.png)
+![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/13b375fdbccf94005e89c3cf54fe8378e60952c2/sc%20v2%20(1).png)
 
 2.Wiping Module
 
