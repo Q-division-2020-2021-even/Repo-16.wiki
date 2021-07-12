@@ -38,6 +38,7 @@ https://www.tinkercad.com/things/azS4oGEDd2N-buzzer-and-led/editel?sharecode=qaW
 
 
 
+https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/WhatsApp%20Image%202021-07-12%20at%2012.31.48%20PM.jpeg
 
 https://www.tinkercad.com/things/aHJZOoENGaa-spectacular-snicket/editel?sharecode=e-5EiejmaH8DKK0y64Rg9hkgEFChtJ-Xxzfa66Q2VtE
 #  Sub system-wise BOM
