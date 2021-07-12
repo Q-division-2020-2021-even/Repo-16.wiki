@@ -1,4 +1,4 @@
-**1.Sub system wise 3D modeling** 
+**1.Sub system-wise 3D modeling** 
 
 1.Sprinkling Cabinet
 
@@ -9,11 +9,11 @@
 
 ![Wiping Module](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Wiping%20Module.png)
 
-**2. Sub system wise Flow Chart**
+**2. Sub system-wise Flow Chart**
 
 1.Sprinkling Cabinet
 
-
+![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/de78098ad5a4ed7bbc378560b07945bda77e0711/sprinkling%20cabinet%20flowchart.png)
 
 2.Wiping Module
 
