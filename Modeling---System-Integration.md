@@ -10,7 +10,7 @@
 
 **3. Circuit diagram**
 
-
+https://www.tinkercad.com/things/4U0sngGJklw-spectacular-rottis/editel?sharecode=-otC02uRaB0KCkgVVVoKaLMKCz5w7IoW3rAH-nE50b8
 
 
 **4. BOM**
