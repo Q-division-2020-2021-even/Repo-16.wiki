@@ -45,5 +45,7 @@ https://www.tinkercad.com/things/aHJZOoENGaa-spectacular-snicket/editel?sharecod
 1.Sprinkling Cabinet
 
 
+![Sprinkling Cabinet](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/WhatsApp%20Image%202021-07-12%20at%201.15.47%20PM.jpeg)
+
 
 2.Wiping Module
