@@ -30,6 +30,8 @@
 
 
 https://www.tinkercad.com/things/azS4oGEDd2N-buzzer-and-led/editel?sharecode=qaWxIrdTy6IdcgrgPbI9hZoMMMG729MVAlTXVVD2z-I
+
+
 2.Wiping Module
 
 
