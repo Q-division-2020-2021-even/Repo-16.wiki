@@ -49,3 +49,7 @@ https://www.tinkercad.com/things/aHJZOoENGaa-spectacular-snicket/editel?sharecod
 
 
 2.Wiping Module
+
+
+
+![Wiping Module](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/WhatsApp%20Image%202021-07-12%20at%201.22.20%20PM.jpeg)
