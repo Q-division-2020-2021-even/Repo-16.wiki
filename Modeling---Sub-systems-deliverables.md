@@ -24,6 +24,8 @@
 1.Sprinkling Cabinet
 
 
+![Sprinkling Cabinet-Circuit](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/WhatsApp%20Image%202021-07-12%20at%2011.59.12%20AM.jpeg)
+
 https://www.tinkercad.com/things/3CbTOcasUce-/editel?sharecode=F7F37DOEB31fWdDbTLc2Hfq_-_6AhLYNauAYyiVkyIU
 
 2.Wiping Module
