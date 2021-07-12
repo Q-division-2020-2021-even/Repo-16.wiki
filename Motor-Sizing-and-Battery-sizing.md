@@ -1,5 +1,7 @@
 **Motor Sizing**
 
+***
+
 
 **1.Sprinkling Cabinet**
 
@@ -13,7 +15,7 @@ Volume of Battery cells-2 each of 16524.719 mm^3,each 9V,R=1 ohm
 
 Volume of battery holder-8.407 cm^3 
 
-
+***
 
 
 **2.Wiping Module**
@@ -33,7 +35,7 @@ Volume of  mobile phone= 5.233 in^3,Mass=0.189 lb mass
 
 
 
-
+***
 
 
 
