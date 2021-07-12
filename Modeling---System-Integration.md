@@ -6,7 +6,7 @@
 
 **2. Flow chart**
 
-![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/4281b07907888ec746342358285b0f66600b0b1a/flowchart%20intergrated.png)
+![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/08961fea4ec03eb1ed093c52d7fb8ad41be6969a/flowchart%20integrated%20v2.png)
 
 **3. Circuit diagram**
 
