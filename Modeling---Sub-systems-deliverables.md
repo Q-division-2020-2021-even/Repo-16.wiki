@@ -17,6 +17,9 @@
 
 2.Wiping Module
 
+
+
+
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/0338609b87fa40ee4a05f489d3157990d52b47c5/wiping%20module%20flowchart.png)
 
 #  Sub system-wise circuit diagram
@@ -28,6 +31,7 @@
 
 https://www.tinkercad.com/things/azS4oGEDd2N-buzzer-and-led/editel?sharecode=qaWxIrdTy6IdcgrgPbI9hZoMMMG729MVAlTXVVD2z-I
 2.Wiping Module
+
 
 
 
