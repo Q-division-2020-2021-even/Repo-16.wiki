@@ -10,6 +10,8 @@
 
 **3. Circuit diagram**
 
+
+![Mobile Wiping Machine](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/WhatsApp%20Image%202021-07-12%20at%201.20.36%20PM.jpeg)
 https://www.tinkercad.com/things/4U0sngGJklw-spectacular-rottis/editel?sharecode=-otC02uRaB0KCkgVVVoKaLMKCz5w7IoW3rAH-nE50b8
 
 
