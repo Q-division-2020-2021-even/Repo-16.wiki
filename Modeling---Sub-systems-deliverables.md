@@ -26,8 +26,12 @@
 
 
 
+https://www.tinkercad.com/things/azS4oGEDd2N-buzzer-and-led/editel?sharecode=qaWxIrdTy6IdcgrgPbI9hZoMMMG729MVAlTXVVD2z-I
 2.Wiping Module
 
+
+
+https://www.tinkercad.com/things/aHJZOoENGaa-spectacular-snicket/editel?sharecode=e-5EiejmaH8DKK0y64Rg9hkgEFChtJ-Xxzfa66Q2VtE
 #  Sub system-wise BOM
 
 1.Sprinkling Cabinet
