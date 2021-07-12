@@ -14,3 +14,6 @@
 
 
 **4. BOM**
+
+
+![Mobile Wiping Machine](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/WhatsApp%20Image%202021-07-12%20at%201.07.23%20PM.jpeg)
