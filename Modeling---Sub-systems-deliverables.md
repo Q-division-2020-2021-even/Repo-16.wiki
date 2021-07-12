@@ -27,6 +27,8 @@
 1.Sprinkling Cabinet
 
 
+![Sprinkling Cabinet](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/WhatsApp%20Image%202021-07-12%20at%2012.48.36%20PM.jpeg)
+
 
 
 https://www.tinkercad.com/things/azS4oGEDd2N-buzzer-and-led/editel?sharecode=qaWxIrdTy6IdcgrgPbI9hZoMMMG729MVAlTXVVD2z-I
