@@ -22,7 +22,7 @@
 #  Sub system-wise circuit diagram
 
 1.Sprinkling Cabinet
-
+https://www.tinkercad.com/things/3CbTOcasUce-/editel?sharecode=F7F37DOEB31fWdDbTLc2Hfq_-_6AhLYNauAYyiVkyIU
 
 2.Wiping Module
 
