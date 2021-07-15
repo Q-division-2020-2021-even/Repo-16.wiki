@@ -2,6 +2,7 @@
 
 1.CONVEYOER BELT SYSTEM
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/CONVEYER%20BELT.jpg)
+https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/CONVEYER%20LOCKS.jpg
 
 
 
