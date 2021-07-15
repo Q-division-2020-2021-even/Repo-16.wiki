@@ -33,14 +33,20 @@ https://www.tinkercad.com/things/jQekIcHfhjW-brave-jarv-juttuli/editel?sharecode
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/DISPLAY%20SYSTEM.jpg)
 TINKERCAD LINK:
 https://www.tinkercad.com/things/c0RvgDEwHNg-stunning-borwo-waasa/editel?sharecode=-xiHzV-4ieYjYpSJvX_d-Ymqd24qbPhlT4kIG6bIAmk
-1.Sprinkling Cabinet
+
+# BILL OF MATERIALS OF CLEANING SYSTEM
+
+|S.NO.|PART NAME|MATERIAL WITH WHICH PART IS MADE UP OF|SPECIFICATION ABOUT PART|QUANTITY|
+|-----|---------|--------------------------------------|------------------------|--------|
+[1]|Clamps|
+
+[2]|5V DC motor|
+
+[3]|Hollow pipe| Made up of aluminium| Pipe is of 8mm and has the Inner Radius of=5mm and Outer Radius=6mm|2|
+[4]|Sponge|
+[5]|Acrylic rod|It is made with plastic material|Rod used is 8.8mm and has the dimension 16mmx5mm|3|
+
+# BILL OF MATERIALS OF DISPLAY SYSTEM
 
 
-![Sprinkling Cabinet](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/WhatsApp%20Image%202021-07-12%20at%201.15.47%20PM.jpeg)
 
-
-2.Wiping Module
-
-
-
-![Wiping Module](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/WhatsApp%20Image%202021-07-12%20at%201.22.20%20PM.jpeg)
