@@ -1,9 +1,8 @@
 # Sub system-wise 3D modeling
 
-1.Sprinkling Cabinet
+1.CONVEYOER BELT SYSTEM
 
 
-![Sprinkling Cabinet](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Sprinkling%20cabinet.png)
 
 2.Wiping Module
 
