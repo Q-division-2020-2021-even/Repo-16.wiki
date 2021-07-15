@@ -1,24 +1,15 @@
-**1. 3D modeling**
-
-![Mobile Wiping Machine](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Mobile%20Wiping%20Machine.png)
-
-
-
-**2. Flow chart**
-
-![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/abbef78a6e5510ff0ce8a34528de265032d76f0d/flowchart%20integrated%20v5.png)
-
-**3. Circuit diagram**
-
-
-![Mobile Wiping Machine](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/WhatsApp%20Image%202021-07-12%20at%201.20.36%20PM.jpeg)
-![Mobile Wiping Machine](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/MOBILE%20WIPING%20MACHINE%20CIRCUIT.jpeg)
-https://www.tinkercad.com/things/4U0sngGJklw-spectacular-rottis/editel?sharecode=-otC02uRaB0KCkgVVVoKaLMKCz5w7IoW3rAH-nE50b8
-
-
-**4. BOM**
-
-
-![Mobile Wiping Machine](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/WhatsApp%20Image%202021-07-12%20at%201.07.23%20PM.jpeg)
-
-![Mobile Wiping Machine](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/WhatsApp%20Image%202021-07-12%20at%201.07.43%20PM.jpeg)
+# 3D MODELLING
+# FLOWCHART
+# CIRCUIT DIAGRAM
+# BILL OF MATERIALS
+|S.NO.|PART NAME|MATERIAL WITH WHICH PART IS MADE UP OF|SPECIFICATION ABOUT PART|QUANTITY|
+|-----|---------|--------------------------------------|------------------------|--------|
+[1]|Clamps|
+[2]|conveyor belt|It is made up of rubber|The dimension is of 44cmx8.6cm|1|
+[3]|5V DC motor|
+[4]|Acrylic sheet|Sheet used is made of plastic|It has a dimension of 25cmx25cmx0.8cm|1|
+[5]|Hollow pipe| Made up of aluminium| Pipe is of 8mm and has the Inner Radius of=5mm and Outer Radius=6mm|2|
+[6]|Sponge|
+[7]|Acrylic rod|It is made with plastic material|Rod used is 8.8mm and has the dimension 16mmx5mm|3|
+[8]|Mobile||it is the object used for wiping.It has the dimensions of 13.7cmx6.7cmx0.7cm|1|
+[9]|Sprinkler|
