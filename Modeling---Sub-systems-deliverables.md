@@ -7,9 +7,8 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/NEMA14%20STEPPER.jpg)
 
 
-2.Wiping Module
-
-![Wiping Module](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Wiping%20Module.png)
+2.CLEANING SYSTEM
+![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/NEMA14%20STEPPER.jpg)
 
 #  Sub system-wise Flow Chart
 
