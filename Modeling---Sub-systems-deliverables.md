@@ -11,6 +11,7 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/MOBILE.jpg)
 
 3.CLEANING SYSTEM
+https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/SHAFT.jpg
 
 
 
