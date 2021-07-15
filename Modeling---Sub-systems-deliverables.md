@@ -25,7 +25,7 @@
 #  Sub system-wise circuit diagram
 
  1.CLEANING SYSTEM (2 DC MOTOR)
- 
+ ![](https://raw.githubusercontent.com/Q-division-2020-2021-even/Repo-16/21736b3d95e69aad3cb833479cc14d737e6e87a6/Unknown.jpg)
 
 2.Wiping Module
 
