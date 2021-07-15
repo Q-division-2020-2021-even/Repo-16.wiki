@@ -24,10 +24,9 @@
 
 #  Sub system-wise circuit diagram
 
-## 1.CLEANING SYSTEM (2 DC MOTOR)
-![https://www.tinkercad.com/things/jQekIcHfhjW-brave-jarv-juttuli/editel?sharecode=keO3kh5nLTu9LaDUyf94ouU9rylvbNbnIsgWbr5kq78](blob:https://web.whatsapp.com/ec232a04-c504-4d43-8db9-43eb3577cd09)
-blob:https://web.whatsapp.com/ec232a04-c504-4d43-8db9-43eb3577cd09
+ 1.CLEANING SYSTEM (2 DC MOTOR)
 
+![](blob:https://web.whatsapp.com/ec232a04-c504-4d43-8db9-43eb3577cd09)
 
 2.Wiping Module
 
