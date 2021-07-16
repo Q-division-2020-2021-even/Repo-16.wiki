@@ -1,5 +1,5 @@
 # 3D MODELLING
-![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/full%20DESIGN.jpg)
+![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/DESign1.jpg)
 
 # FLOWCHART
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/flowchart.jpg)
