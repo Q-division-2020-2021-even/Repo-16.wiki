@@ -18,20 +18,11 @@
 
 #  Sub system-wise Flow Chart
 
-1.Sprinkling Cabinet
-
-![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/13b375fdbccf94005e89c3cf54fe8378e60952c2/sc%20v2%20(1).png)
-
-2.Wiping Module
-
-
-
-
-![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/0338609b87fa40ee4a05f489d3157990d52b47c5/wiping%20module%20flowchart.png)
+![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/flowchart.jpg)
 
 #  Sub system-wise circuit diagram
 
- ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/flowchart.jpg)
+
 
 # BILL OF MATERIALS OF CLEANING SYSTEM
 
