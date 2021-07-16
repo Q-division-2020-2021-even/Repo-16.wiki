@@ -4,7 +4,6 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/CONVEYER%20BELT.jpg)
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/CONVEYER%20LOCKS.jpg)
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/CONVEYER%20SHAFT.jpg)
-![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/NEMA14%20STEPPER.jpg)
 
 
 ## 2.DISPLAY SYSTEM
