@@ -15,5 +15,5 @@
 [5]|Hollow pipe| Made up of aluminium| Pipe is of 8mm and has the Inner Radius of=5mm and Outer Radius=6mm|2|
 [6]|Sponge|made of polyester ||2|
 [7]|Acrylic rod|It is made with plastic material|Rod used is 8.8mm and has the dimension 16mmx5mm|3|
-[8]|Mobile||it is the object used for wiping.It has the dimensions of 13.7cmx6.7cmx0.7cm|1|
+[8]|Mobile|metal or aluminium coated |it is the object used for wiping.It has the dimensions of 13.7cmx6.7cmx0.7cm|1|
 [9]|Sprinkler|used to drip water| default dimension as per design|1|
