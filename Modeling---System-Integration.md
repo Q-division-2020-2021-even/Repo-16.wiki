@@ -4,6 +4,7 @@ MAIN BODY
 # FLOWCHART
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/flowchart.jpg)
 # CIRCUIT DIAGRAM
+![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/CIRCUIT.jpg)
 # BILL OF MATERIALS
 |S.NO.|PART NAME|MATERIAL WITH WHICH PART IS MADE UP OF|SPECIFICATION ABOUT PART|QUANTITY|
 |-----|---------|--------------------------------------|------------------------|--------|
