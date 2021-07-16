@@ -10,7 +10,7 @@
 |-----|---------|--------------------------------------|------------------------|--------|
 [1]|Clamps|used to hold the objects for designing||3|
 [2]|conveyor belt|It is made up of rubber|The dimension is of 44cmx8.6cm|1|
-[3]|5V DC motor| made of iron and magnets||3|
+[3]|5V DC motor| made of iron and magnets|it rotates as per the voltage applied|3|
 [4]|Acrylic sheet|Sheet used is made of plastic|It has a dimension of 25cmx25cmx0.8cm|1|
 [5]|Hollow pipe| Made up of aluminium| Pipe is of 8mm and has the Inner Radius of=5mm and Outer Radius=6mm|2|
 [6]|Sponge|made of polyester ||2|
