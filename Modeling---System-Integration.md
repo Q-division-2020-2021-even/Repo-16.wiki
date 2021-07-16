@@ -8,7 +8,7 @@
 # BILL OF MATERIALS
 |S.NO.|PART NAME|MATERIAL WITH WHICH PART IS MADE UP OF|SPECIFICATION ABOUT PART|QUANTITY|
 |-----|---------|--------------------------------------|------------------------|--------|
-[1]|Clamps|used to hold the objects for designing||3|
+[1]|Clamps|made of iron or steel|used to hold the objects for designing|3|
 [2]|conveyor belt|It is made up of rubber|The dimension is of 44cmx8.6cm|1|
 [3]|5V DC motor| made of iron and magnets|it rotates as per the voltage applied|3|
 [4]|Acrylic sheet|Sheet used is made of plastic|It has a dimension of 25cmx25cmx0.8cm|1|
