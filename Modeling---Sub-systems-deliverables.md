@@ -31,15 +31,10 @@
 
 #  Sub system-wise circuit diagram
 
- 1.CLEANING SYSTEM (2 DC MOTOR)
+ CLEANING SYSTEM (3 DC MOTOR)
  ![](https://raw.githubusercontent.com/Q-division-2020-2021-even/Repo-16/21736b3d95e69aad3cb833479cc14d737e6e87a6/Unknown.jpg)
 TINKERCAD LINK:
 https://www.tinkercad.com/things/jQekIcHfhjW-brave-jarv-juttuli/editel?sharecode=keO3kh5nLTu9LaDUyf94ouU9rylvbNbnIsgWbr5kq78
-
-2.DISPLAY SYSTEM
-![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/DISPLAY%20SYSTEM.jpg)
-TINKERCAD LINK:
-https://www.tinkercad.com/things/c0RvgDEwHNg-stunning-borwo-waasa/editel?sharecode=-xiHzV-4ieYjYpSJvX_d-Ymqd24qbPhlT4kIG6bIAmk
 
 # BILL OF MATERIALS OF CLEANING SYSTEM
 
