@@ -48,7 +48,7 @@
 ***
 
 **Concept 3**
-![Design 3](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/mobilewipe4.png)
+
 | Sl No | Interpreting about the Concept 3 |
 |-------|-----------|
 |   1  |  The mobile is placed on the roller for movement  |
