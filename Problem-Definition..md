@@ -61,8 +61,8 @@
 ### TASK-E IDENTIFYING CLIENTS FUNCTIONS
 |SL.NO|LIST OF FUNCTIONS|USER NAME|WRITE(COMMON/UNIQUE/CONTRADICTORY)|
 |-----|-----------------|---------|----------------------------------|
-|1.| It should clean the mobile using a cleaning solution. |Independent people.      | Common |
-|2.|It should at least work 20 times on a single charge. | Independent people.   | Common|
+|1.| It should clean the mobile using a cleaning solution. |Independent people/ Mobile service centers     | Common |
+|2.|It should at least work 20 times on a single charge. | Independent people/ Mobile service centers  | Common|
 |3.|It should clean the mobile using a cleaning solution.  |  Mobile Service Center.  | Unique|
 |4.| IThe solution should be sprinkled from the machine.|Mobile Service Center.  | Unique |
 ### TASK F-PROBLEM DEFINITION
