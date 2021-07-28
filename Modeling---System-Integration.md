@@ -2,7 +2,7 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/DESign1.jpg)
 
 # FLOWCHART
-![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/flowchart.jpg)
+![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/866f7a56e0a479b181ca91c6f1042f35d2c8a6b9/flowchart_integrated%20v10.png)
 # CIRCUIT DIAGRAM
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/CIRCUIT.jpg)
 # BILL OF MATERIALS
