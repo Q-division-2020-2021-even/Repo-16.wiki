@@ -3,7 +3,7 @@
 
 **Engineering Exploration**
 
-** Course Project : Wiping Machine.**
+**Course Project : Wiping Machine**
 
 | Roll Number  | Name | USN NO |  PHONE NO  |  EMAIL  |
 | ------------- | ------------- | ------------- |  ------------- |  -------------   |
