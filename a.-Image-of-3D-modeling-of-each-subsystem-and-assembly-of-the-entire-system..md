@@ -7,6 +7,8 @@
 ![Conveyer belt main block](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/main%20body.png)
 ![Screw](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/3MM.png)
 ![Screw](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/screw.png)
+![Wiping Module](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Rs-280.png)
+
 
 ## 2.DISPLAY SYSTEM
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/MOBILE.jpg)
