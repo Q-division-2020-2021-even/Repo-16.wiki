@@ -9,6 +9,7 @@
 ![Screw](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/screw.png)
 ![Wiping Module](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Rs-280.png)
 ![Wiping Module](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/Dc%20coupler.png)
+![Wiping Module](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/IR%20sensor.png)
 
 
 ## 2.DISPLAY SYSTEM
