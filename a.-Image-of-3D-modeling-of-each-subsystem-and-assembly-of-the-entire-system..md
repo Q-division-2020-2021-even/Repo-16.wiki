@@ -13,3 +13,6 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/SHAFT.jpg)
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/SPONGE.jpg)
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/RENDER.jpg)
+
+# 3D MODELLING
+![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/DESign1.jpg)
