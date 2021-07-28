@@ -1,47 +1,41 @@
-**Motor Sizing**
+## MOTOR SIZING
 
-***
-
-
-**1.Sprinkling Cabinet**
-
-Volume of Sprinkler filled with ethanol solution= 1.854 in^3,Mass= 0.067 lb mass
-
-Volume of Push button switch for starting the assembly=102.392 mm^3,Mass= 0.000 lb mass
-
-Volume of LED and buzzer-Indicates the movement of mobile phone= 576.079 mm^3 ,Mass=0.004 lb mass
-
-Volume of Battery cells-2 each of 16524.719 mm^3,each 9V,R=1 ohm
-
-Volume of battery holder-8.407 cm^3 
-
-***
+|SL NO |OBJECT|MASS(in kg) |AREA(in mm^2)|VOLUME(in mm^3) |  
+|------|------|------------|-------------|----------------|
+|01|Cleaner shaft  1|0.172 |5637.065|17029.687|
+|02|Cleaner shaft  1|0.172 |5637.065|17029.687|
+|03|Conveyor belt|0.039|78576.86|38836.83|
 
 
-**2.Wiping Module**
+*Total mass of the slider crank(m) = 0.383 kg*
 
-Volume of wiper with sponge moving with slider crank mechanism-341.166 in^3,12.325 lb mass
+*Torque= total mass * radius*
+ Torque = m X r
 
-Volume of rack and pinion- 7.91 in^3,Mass=1.6321 kg
+         =0.383kg X 2.0 cm
 
-Volume of slider shaft- 99088.345 mm^3,Mass=0.099 kg
+         =0.766 kg-cm
+### Therefore, 1 DC Motor of 60 rpm is required.
 
-Volume of tray-16159.867 mm^3,Mass= 0.016 kg
+|SLNO|OBJECT|QUANTITY|VOLTAGE| CURRENT|
+|----|------|--------|-------|--------|
+|01|DC Motor|1|12V|300mA|
+|02|Arduino UNO|1|5V|100mA|
 
-Volume of DC motor-0.000 m^3 ,0.092 lb mass
+Factor Of Safety(FOS)=1.2
+|CURRENT * FOS|
+|-------------|
+|300*1.2=360mA|
+|100 X 1.2=120mA|
 
-Volume of  mobile phone= 5.233 in^3,Mass=0.189 lb mass
+### The total power required:-
+12V-360mA
 
-
-
-
-***
-
-
-
-**Battery Sizing**
-
-
-Required mAh = number of hours x number of motors x Current for 1 motor ( loaded condition ) 
-               1*2*9=18 mAh
+5V-120mA
  
+### Battery Specifications
+Battery runtime= 5 hours
+|VOLTAGE|AMPERE-HOURS|
+|-------|------------|
+|12|1.8Ahr|
+|5|0.6Ahr|
