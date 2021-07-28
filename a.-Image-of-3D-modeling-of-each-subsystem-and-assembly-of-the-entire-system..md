@@ -15,4 +15,4 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/RENDER.jpg)
 
 # 3D MODELLING
-![](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/DESign1.jpg)
+![Mobile Wiping Machine](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/main%20mobile%20screen%20wiper.png)
