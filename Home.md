@@ -1,9 +1,9 @@
-Welcome to the Repo-16 wiki!
-***
+**Welcome to the Repo-16 wiki!**
 
-#Engineering Exploration
 
-# Course Project : Wiping Machine.
+**Engineering Exploration**
+
+** Course Project : Wiping Machine.**
 
 | Roll Number  | Name | USN NO |  PHONE NO  |  EMAIL  |
 | ------------- | ------------- | ------------- |  ------------- |  -------------   |
