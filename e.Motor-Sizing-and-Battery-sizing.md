@@ -1,4 +1,4 @@
-## MOTOR SIZING
+## MOTOR SIZING and BATTERY SIZING
 
 |SL NO |OBJECT|MASS(in kg) |AREA(in mm^2)|VOLUME(in mm^3) |  
 |------|------|------------|-------------|----------------|
