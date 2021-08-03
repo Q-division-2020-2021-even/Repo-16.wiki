@@ -26,7 +26,7 @@ Therefore , we require 200 rpm DC motor
 |DC motor	|    3	     |           15	   |            300      |
 |Arduino	 |   1	     |          5-12	   |            100      |
 |IR Sensor	 |   3	     |           15	   |             60      | 
-|Total	          |    ---	|      ----	   |            521      |
-Required Total Current = 521 * 1.5 = 650mA
+|Total	          |    ---	|      ----	   |            460    |
+Required Total Current = 460 * 1.5 = 690mA
 
-Therefore, We need an adapter of 12v 650 mA
+Therefore, We need an adapter of 12v 690 mA
