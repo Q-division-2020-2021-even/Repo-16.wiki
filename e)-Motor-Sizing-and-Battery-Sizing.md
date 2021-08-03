@@ -25,13 +25,13 @@ POWER CALCULATIONS
 
 |Components	|Quantity	|Voltage (in Volts)	|Current (in mA)|
 |---------|------------------|---------------------|---------------------|
-DC motor	1	5	300
-LED Bulbs	2	5	30
-Arduino	1	5-12	100
-PIR Sensor	1	5	60
-Buzzer	1	5	30
-LCD DISPLAY	1	5	1
-Total	---	----	521
+|DC motor	|    1	     |           5	   |            300      |
+|LED Bulbs	 |   2	     |           5	   |             30      | 
+|Arduino	 |   1	     |          5-12	   |            100      |
+|PIR Sensor	 |   1	     |           5	   |             60      | 
+|Buzzer	         |   1	     |           5	   |             30      |
+| LCD DISPLAY	 |   1	     |           5	   |             1       |
+|Total	          |    ---	|      ----	   |            521      |
 Required Total Current = 521 * 1.5 = 650mA
 
 Therefore, We need an adapter of 12v 650 mA
