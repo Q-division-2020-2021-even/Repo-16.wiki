@@ -7,8 +7,6 @@
 |03|Conveyor belt|0.039|78576.86|38836.83|
 
 
-Weight of one 10 cm PVC pipe = 60g Weight of Shaft = 5g Weight of pinion = 75g
-
 Total weight of rotating part, M = 60 + 5 + 75 = 140g ~ 0.150kg
 
 Coefficient of friction, n = 0.25 Coefficient of gravity, g = 9.8m^2/s
