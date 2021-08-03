@@ -22,8 +22,9 @@ Required torque = T * FOS = 0.375 * 1.5 = 5.6kgcm
 Therefore , we require 200 rpm DC motor
 
 POWER CALCULATIONS
+
+|Components	|Quantity	|Voltage (in Volts)	|Current (in mA)|
 |---------|------------------|---------------------|---------------------|
-Components	Quantity	Voltage (in Volts)	Current (in mA)
 DC motor	1	5	300
 LED Bulbs	2	5	30
 Arduino	1	5-12	100
