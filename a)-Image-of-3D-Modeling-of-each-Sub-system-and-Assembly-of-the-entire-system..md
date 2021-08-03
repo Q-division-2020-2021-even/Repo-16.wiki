@@ -19,3 +19,4 @@
 ![Wiping Module](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/dripper.png)
 
 # 3D MODELLING
+![Mobile Wiping Machine](https://github.com/Q-division-2020-2021-even/Repo-16/blob/main/3D%20model.png)
