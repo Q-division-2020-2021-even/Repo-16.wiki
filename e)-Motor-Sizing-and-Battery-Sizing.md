@@ -21,7 +21,7 @@ Required torque = T * FOS = 0.375 * 1.5 = 5.6kgcm
 
 Therefore , we require 200 rpm DC motor
 
-POWER CALCULATIONS
+**POWER CALCULATIONS**
 
 |Components	|Quantity	|Voltage (in Volts)	|Current (in mA)|
 |---------|------------------|---------------------|---------------------|
